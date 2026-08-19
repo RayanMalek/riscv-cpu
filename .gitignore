@@ -1,0 +1,16 @@
+# Simulation build outputs (compiled binaries live here)
+sim/*
+!sim/.gitkeep
+
+# Waveform dumps
+*.vcd
+
+# Icarus Verilog artifacts
+*.vvp
+*.out
+a.out
+
+# macOS / editor cruft
+.DS_Store
+*~
+*.swp
